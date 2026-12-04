@@ -120,4 +120,8 @@ To use a model in the app, create `models/chosen.json`:
 ```
 
 Only load model files that you created yourself.
-## DEMO
+
+
+https://github.com/user-attachments/assets/e4a547bc-67e6-42cf-bdfb-01ea76212eef
+
+
