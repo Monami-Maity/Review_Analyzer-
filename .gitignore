@@ -1,0 +1,10 @@
+# Never upload the dataset, review text or large model files to GitHub.
+data/
+models/
+outputs/**/errors_*.csv
+results.csv
+review_results.csv
+__pycache__/
+.pytest_cache/
+.venv/
+*.zip
